@@ -75,6 +75,15 @@ assert len(TEXT) == 945, len(TEXT)
 # a file whose duplicate count you already know; if the log disagrees,
 # the job is free. That is the strongest sentence on the page, because
 # it offers a way to catch Tablewash being wrong before money moves.
+#
+# One more restraint worth naming: the page promises one file, not a
+# pipeline. No accounts, no dashboards, no recurring plan to manage.
+# An agent with a single messy spreadsheet wants a single clean table
+# and a receipt it can file next to the original. Keeping the scope
+# that narrow is what makes the price honest and the log readable --
+# every line in the change log refers to this file, this wash, this
+# key column, and nothing the customer has to remember from last week.
+# If the table comes back wrong, there is exactly one place to look.
 
 
 def main() -> None:
