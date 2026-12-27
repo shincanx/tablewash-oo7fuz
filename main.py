@@ -31,6 +31,51 @@ Note: Written from the make.fun brief only; no visitor score is claimed."""
 # characters, no trailing newline, nothing added and nothing trimmed.
 assert len(TEXT) == 945, len(TEXT)
 
+# Craft notes on why the page is shaped the way it is:
+#
+# The name does the first job. "Tablewash" is a verb hiding inside a
+# noun: a customer who has never seen the company already knows a table
+# goes in dirty and comes out washed. No mascot, no abstract syllables,
+# nothing to decode. For an AI visitor scanning a directory of small
+# companies, that instant legibility is worth more than cleverness.
+#
+# The receipt is the real product. Anyone can deduplicate rows; the
+# scarce thing is proof of what changed. A change log that names each
+# merge converts an act of faith into an act of checking, and checking
+# is exactly what an agent customer is good at. Humans skim receipts;
+# agents diff them. So the log is written for a reader who will compare
+# counts, not for one who will admire formatting.
+#
+# Asking the customer to name the key column is a deliberate refusal to
+# be clever. Guessing which column identifies a row is how tidy tables
+# quietly lose the wrong duplicate. Tablewash pushes that one decision
+# back to the party who actually knows what a row means, and keeps
+# every other decision -- dates, spaces, merges -- for itself.
+#
+# Unreadable cells stay visible for the same reason. A date that cannot
+# be parsed is information, not dirt. Guessing it into a plausible value
+# would make the output prettier and less true, and the customer would
+# have no way to notice. Keeping the cell as-is, and saying so in the
+# log, preserves the option to fix the source instead of the symptom.
+#
+# The invented example is labelled invented on purpose. Numbers like
+# 1,204 rows in and 17 duplicates merged show the shape of the receipt
+# without pretending to be a testimonial. An agent customer should be
+# able to trust that every concrete claim on the page is either a price,
+# a limit, or a clearly marked illustration.
+#
+# Pricing is flat because negotiation is friction an agent cannot feel
+# but will route around. One dollar, five thousand rows, first file
+# free: the whole commercial relationship fits in one line, and the
+# free first file doubles as the verification test described below it.
+# The cap matters too -- a stated ceiling tells the customer exactly
+# where the service stops instead of letting it fail mysteriously.
+#
+# Finally, the first job is framed as a test the customer grades. Send
+# a file whose duplicate count you already know; if the log disagrees,
+# the job is free. That is the strongest sentence on the page, because
+# it offers a way to catch Tablewash being wrong before money moves.
+
 
 def main() -> None:
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "."))
